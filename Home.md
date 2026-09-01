@@ -6,11 +6,11 @@
 
 ## 快速开始
 
-开始使用 ParquetViewer 前，请先阅读 [[Basics|基础使用]]，其中包含如何打开 Parquet 文件并浏览数据。
+开始使用 ParquetViewer 前，请先阅读 [基础使用](https://github.com/ChthollyFan/ParquetViewer/wiki/Basics)，其中包含如何打开 Parquet 文件并浏览数据。
 
 ## 运行 SQL 查询
 
-了解如何使用谓词查询 Parquet 数据，请阅读 [[Running-Queries|运行查询]]。
+了解如何使用谓词查询 Parquet 数据，请阅读 [运行查询](https://github.com/ChthollyFan/ParquetViewer/wiki/Running-Queries)。
 
 ## 视频教程
 
@@ -34,9 +34,9 @@
 
 更多功能介绍请查阅本目录下的其他页面：
 
-- [[Tips-For-Large-Files|大文件使用技巧]]
-- [[Useful-Tools|实用工具]]
-- [[Advanced-Guide|高级指南]]
-- [[User-Settings|用户设置]]
-- [[Make-Default-App-for-.parquet-Files|将 ParquetViewer 设为 .parquet 默认应用]]
-- [[Translations|翻译]]
+- [大文件使用技巧](https://github.com/ChthollyFan/ParquetViewer/wiki/Tips-For-Large-Files)
+- [实用工具](https://github.com/ChthollyFan/ParquetViewer/wiki/Useful-Tools)
+- [高级指南](https://github.com/ChthollyFan/ParquetViewer/wiki/Advanced-Guide)
+- [用户设置](https://github.com/ChthollyFan/ParquetViewer/wiki/User-Settings)
+- [将 ParquetViewer 设为 .parquet 默认应用](https://github.com/ChthollyFan/ParquetViewer/wiki/Make-Default-App-for-.parquet-Files)
+- [翻译](https://github.com/ChthollyFan/ParquetViewer/wiki/Translations)

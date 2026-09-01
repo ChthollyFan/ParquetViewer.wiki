@@ -48,7 +48,7 @@ WHERE [field with spaces and punctuation!] <> 'not equals'
 
 查询仅针对**已加载进应用程序的记录**（默认前 1000 条）生效。要对更多记录执行查询，必须增大 **记录数量（Record Count）**，以将 Apache Parquet 文件中的更多数据加载进应用程序。
 
-加载更多数据需要更多系统内存，因此对于非常大的文件可能会造成负担。参见 [[Tips-For-Large-Files|大文件使用技巧]]。
+加载更多数据需要更多系统内存，因此对于非常大的文件可能会造成负担。参见 [大文件使用技巧](https://github.com/ChthollyFan/ParquetViewer/wiki/Tips-For-Large-Files)。
 
 ### 更多工具
 

@@ -8,7 +8,7 @@
 
 ## 日期 / 日期时间
 
-默认情况下，日期时间值按用户本地格式渲染。但你可以通过 `Edit → Date Format` 选项全局控制渲染和导出时使用的格式。详见 [[User-Settings|用户设置]]。
+默认情况下，日期时间值按用户本地格式渲染。但你可以通过 `Edit → Date Format` 选项全局控制渲染和导出时使用的格式。详见 [用户设置](https://github.com/ChthollyFan/ParquetViewer/wiki/User-Settings)。
 
 ## 浮点 / 双精度
 
